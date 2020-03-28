@@ -1,0 +1,1 @@
+#### [If you need help feel free to join the Support Discord](https://discord.gg/fDCaKMX)
