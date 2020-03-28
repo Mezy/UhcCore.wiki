@@ -16,3 +16,5 @@ Ok, so you've downloaded the plugin jar from [spigot](https://www.spigotmc.org/r
 * `scenarios.yml`: Configures extra options for certain scenarios (Cutclean, Timebomb, PestPvE, Noclean, SkyHigh, FastSmelting, WeakestLink, and LoveAtFirstSight).
 * `scoreboard.yml`: Configures what the scoreboard shows on your server during gameplay.
 * `storage.yml`: Stores which worlds are used for gameplay (not recommended to change this document!)
+
+4. When making changes to any of these documents, make sure that each line is in correct YAML syntax. You can check this with the [YAML checker here](https://yamlchecker.com/). Common config-breaking mistakes include aligning with the `TAB` key (use only spaces) or typing in invalid scenario names.
