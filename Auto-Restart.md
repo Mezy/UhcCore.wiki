@@ -1,4 +1,3 @@
-# Auto Restart
 In order for a new game to load you need to restart your server, you can automate this. The best method for this depends on your setup.
 
 ### Hosted on your own PC or dedicated server
