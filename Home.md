@@ -1,9 +1,9 @@
-### **Welcome to the UhcCore Wiki!** 
+# **Welcome to the UhcCore Wiki!** 
 ![](https://cdn.discordapp.com/icons/275664945348345866/be8aa65df0151057338e174bf7e8d058.webp?size=128)
 
-### Overview
+## Overview
 
-UHC-Core is a free Bukkit plugin for 1.8 - 1.15 It allows you to automate Ultra Hardcore games on a dedicated server! It is highly configurable and has many fun scenarios to choose from (full list can be found here). The aim of this wiki is to provide documentation for the use of this plugin. Some of the main features include: 
+UhcCore is a free Bukkit plugin for 1.8 - 1.15 It allows you to automate Ultra Hardcore games on a dedicated server! It is highly configurable and has many fun scenarios to choose from (full list can be found here). The aim of this wiki is to provide documentation for the use of this plugin. Some of the main features include: 
 
 * Easy GUI team creation (no commands)
 * Start command, you can use /start to force start games. (Permission: uhc-core.commands.start)
@@ -25,5 +25,3 @@ UHC-Core is a free Bukkit plugin for 1.8 - 1.15 It allows you to automate Ultra 
 * And more (Read the config to see all features) ...
 
 If you have any more questions after reading this wiki, feel free to join our discord [here](https://discord.gg/fDCaKMX)!
-
--Mezy and Penguindude1024
