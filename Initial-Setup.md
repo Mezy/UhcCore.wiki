@@ -1,5 +1,3 @@
-# Initial Setup
-
 ## Getting the plugin up and running
 Ok, so you've downloaded the plugin jar from [spigot](https://www.spigotmc.org/resources/uhccore-automated-uhc-for-minecraft-1-8-8-1-15.47572/) or the [releases page](https://github.com/Mezy/UhcCore/releases), and now you want to install the plugin. It's pretty simple, and the instructions are the same for every version of Minecraft (1.8.8 - 1.15.x): 
 
