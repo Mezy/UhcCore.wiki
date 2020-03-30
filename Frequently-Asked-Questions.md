@@ -1,0 +1,24 @@
+# Frequently Asked Questions
+* How do I force start games?
+* How do I add a custom lobby?
+* How do I change the spawn point of the lobby?
+* Why does my server lag after startup?
+* Having issues with a config file not changing / giving errors?
+
+### How do I force start games?
+You can use the /start command to force start games. The permission needed to use this command is uhc-core.commands.start.
+
+### How do I add a custom lobby?
+You can add a custom lobby by pasting a worldedit schemetic called lobby in plugins/UhcCore/.
+
+### How do I change the spawn point of the lobby?
+The spawn point of the lobby is the block where from you copied the lobby in worldedit. To change it select the lobby, stand on the block you want players to spawn, type //copy, save the schemetic //schem save lobby and finally move the schemetic file from plugins/Worldedit/schemetics/ to plugins/UhcCore/
+
+### Why does my server lag after startup?
+First check if it is really your server lagging. To do this type /tps, if the first number is yellow or red and the game has not started yet a possible solution to fix this issue is by (This problem is caused by having corrupted worlds, this can happen when switching from a for example 1.14 to 1.13):
+1. Turning off your server.
+2. Delete all world files (The folders with UUID as name as well as your normal world, world_nether and world_the_end).
+3. You can now turn your server back on and let everything load.
+
+### Having issues with a config file not changing / giving errors?
+There might be a error in your config, copy your config and paste it on this site to find syntax errors: https://yamlchecker.com/
