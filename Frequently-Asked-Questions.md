@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 * [How do I force start games?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#how-do-i-force-start-games)
 * [How do I add a custom lobby?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#how-do-i-add-a-custom-lobby)
 * [How do I change the spawn point of the lobby?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#how-do-i-change-the-spawn-point-of-the-lobby)
