@@ -3,6 +3,7 @@
 * [How do I change the spawn point of the lobby?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#how-do-i-change-the-spawn-point-of-the-lobby)
 * [Why does my server lag after startup?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#why-does-my-server-lag-after-startup)
 * [Having issues with a config file not changing / giving errors?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#having-issues-with-a-config-file-not-changing--giving-errors)
+* [I added a kit / craft but it doesn't appear in the menu?](https://github.com/Mezy/UhcCore/wiki/Frequently-Asked-Questions#i-added-a-kit--craft-but-it-doesnt-appear-in-the-menu)
 
 ### How do I force start games?
 You can use the /start command to force start games. The permission needed to use this command is uhc-core.commands.start.
@@ -21,3 +22,6 @@ First check if it is really your server lagging. To do this type /tps, if the fi
 
 ### Having issues with a config file not changing / giving errors?
 There might be a error in your config, copy your config and paste it on this site to find syntax errors: https://yamlchecker.com/
+
+### I added a kit / craft but it doesn't appear in the menu?
+If above question did not solve the issue there might be a syntax error in the kit/craft formatting. Open your `latest.log` file (you can also do this by using /upload log) and look for your kit/craft name.
