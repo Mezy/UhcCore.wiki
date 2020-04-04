@@ -17,5 +17,6 @@ Ok, so you've downloaded the plugin jar from [spigot](https://www.spigotmc.org/r
 UHC is a resource intensive gamemode as whole worlds need to be loaded. Ways to improve preformance are:
 * If you don't need the nether in your UHC turn it off, this is one world less that needs to be kept in memory.
 * Make your world smaller.
+* Lower your server loading distance.
 * Turn off your default nether / end worlds. The plugin loads their own nether / end worlds so the default once are not needed. You can turn off the default nether in your `server.properties` and the end in your `bukkit.yml`.
 * While the plugin works fine on Bukkit / Spigot servers, switching to Paper might improve preformance.
