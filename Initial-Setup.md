@@ -13,7 +13,7 @@ Ok, so you've downloaded the plugin jar from [spigot](https://www.spigotmc.org/r
 
 4. When making changes to any of these documents, it's important to use the correct YAML syntax. You can check this with the [YAML checker here](https://yamlchecker.com/). Common config-breaking mistakes include aligning with the `TAB` key (use only spaces) or typing in invalid scenario names.
 
-## Ways to improve server preformance
+## Ways to improve server performance
 UHC is a resource intensive gamemode as whole worlds need to be loaded. Ways to improve preformance are:
 * If you don't need the nether in your UHC turn it off, this is one world less that needs to be kept in memory.
 * Make your world smaller.
