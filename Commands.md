@@ -7,6 +7,7 @@ Command | Description | Permission
 /chat | This command is used to toggle between global and team chat. | -
 /teleport <player> | This command can be used by spectating players. | Enabled for all spectators by default. (When disabled use the permission 'uhc-core.commands.teleport-admin')
 /teleport \<x> \<y> \<z> | This command can be used to teleport to coordinates. (If you want to use the vanilla /tp command use '/minecraft:tp') | uhc-core.commands.teleport-admin
+/seed| This command is overridden from the vanilla /seed command to stop confusion, and shows the seed to the player. | uhc-core.commands.seed
 /spectate | You might use this command to toggle spectator mode, when in spectator mode you will automatically be put in spectator mode at the start of a game. | uhc-core.commands.spectate
 /start | This command is used to force start games. | uhc-core.commands.start
 /scenarios | This command is used to view active / edit scenarios. | uhc-core.scenarios.edit (To edit)
