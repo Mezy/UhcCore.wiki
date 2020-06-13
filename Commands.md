@@ -14,7 +14,7 @@ Command | Description | Permission
 /teaminventory | This command can be used when the team inventory scenario is enabled. | -
 /hub | This command can be used to return to the bungeecord lobby server (When enabled). | -
 /iteminfo | This command can be used to generate the item json used in your config files for kits / crafts. | uhc-core.commands.iteminfo
-/upload \<file> | This command can be used to upload a config file to haste bin, you might be requested to do this when you ask for support. | uhc-core.commands.iteminfo
+/upload \<file> | This command can be used to upload a config file to haste bin, you might be requested to do this when you ask for support. | uhc-core.commands.upload
 /revive \<player> \[clear] | This command can be used to revive death players. You can optionally use clear as 2nd argument to revive the player without spawning back in their items. | uhc-core.commands.revive
 /crafts | This command can be used to view custom crafts or to create them. | uhc-core.commands.crafts.create (Only needed for creating custom crafts)
  /top | This command teleports players to the highest block above their head. | uhc-core.commands.top 
