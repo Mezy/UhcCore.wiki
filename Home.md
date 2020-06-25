@@ -3,7 +3,7 @@
 
 ## Overview
 
-UhcCore is a free Bukkit plugin for 1.8 - 1.15 It allows you to automate Ultra Hardcore games on a dedicated server! It is highly configurable and has many fun scenarios to choose from (full list can be found here). The aim of this wiki is to provide documentation for the use of this plugin. Some of the main features include: 
+UhcCore is a free Bukkit plugin for 1.8 - 1.16 It allows you to automate Ultra Hardcore games on a dedicated server! It is highly configurable and has many fun scenarios to choose from (full list can be found here). The aim of this wiki is to provide documentation for the use of this plugin. Some of the main features include: 
 
 * Easy GUI team creation (no commands)
 * Start command, you can use /start to force start games. (Permission: uhc-core.commands.start)
