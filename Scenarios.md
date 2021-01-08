@@ -47,3 +47,4 @@ Randomized Crafts | This scenario randomizes the results of all crafts.
 Monsters Inc. | In this scenario all doors are linked as portals.
 Achievement Hunter | Players start with 5 hearts. For every achievement, players get a half heart of health.
 Nine Slots | You can only use your hotbar to hold items.
+Nether Start | Start the game with all the players spawning in the nether.
