@@ -9,7 +9,8 @@
 You can use the /start command to force start games. The permission needed to use this command is uhc-core.commands.start.
 
 ### How do I add a custom lobby?
-You can add a custom lobby by pasting a worldedit schemetic called lobby in plugins/UhcCore/.
+You can add a custom lobby by placing a worldedit schemetic called lobby in plugins/UhcCore/.
+If you have a large lobby or want to include NPC's it's recommended to enable the `lobby-in-default-world` feature.
 
 ### How do I change the spawn point of the lobby?
 The spawn point of the lobby is the block where from you copied the lobby in worldedit. To change it select the lobby, stand on the block you want players to spawn, type //copy, save the schemetic //schem save lobby and finally move the schemetic file from plugins/Worldedit/schemetics/ to plugins/UhcCore/
