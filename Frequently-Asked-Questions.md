@@ -10,6 +10,7 @@ You can use the /start command to force start games. The permission needed to us
 
 ### How do I add a custom lobby?
 You can add a custom lobby by placing a worldedit schemetic called lobby in plugins/UhcCore/.
+
 If you have a large lobby or want to include NPC's it's recommended to enable the `lobby-in-default-world` feature.
 
 ### How do I change the spawn point of the lobby?
