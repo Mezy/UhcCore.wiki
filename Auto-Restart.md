@@ -19,12 +19,12 @@ I would suggest using something like this, but you can configure it yourself.
 `goto start`
 
  - Change it to fit your needs
-@echo off - Makes it look perty :)
-title - Changes the name of the command prompt window so you can find it easily if you have many servers running.
-:start: - Marks the point in the file that the loop begins
-cls - clears all text from the command window, everything is saved to your /logs/ anyway. Frees some memory
-goto start - Will only run once the server is stopped. Is the executor for the loop.
-You can also change `-Xmx3G` and `-Xms256M` to whatever amount of RAM you would like the server to use. Xmx is maximum, Xms is minimum.
+* @echo off : Makes it look perty :)
+* title : Changes the name of the command prompt window so you can find it easily if you have many servers running.
+* :start: : Marks the point in the file that the loop begins
+* cls : clears all text from the command window, everything is saved to your /logs/ anyway. Frees some memory
+* goto start : Will only run once the server is stopped. Is the executor for the loop.
+* You can also change `-Xmx3G` and `-Xms256M` to whatever amount of RAM you would like the server to use. Xmx is maximum, Xms is minimum.
 
 - More optional lines:
-pause - will require a button press to continue to the next line
+*pause : will require a button press to continue to the next line
