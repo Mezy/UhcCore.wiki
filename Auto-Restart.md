@@ -11,12 +11,12 @@ If your host doesn't use Multicraft contact your host.
 ### If you don't want to bother with a restart script (Windows Only)
 You can add some extra commands to the start.bat file you most likely use to start your server.
 I would suggest using something like this, but you can configure it yourself.
-`@echo off
-title <Server Name>
-:start:
-cls
-java -Xmx3G -Xms256M -jar <Server File>.jar --nogui
-goto start`
+`@echo off`
+`title <Server Name>`
+`:start:`
+`cls`
+`java -Xmx3G -Xms256M -jar <Server File>.jar --nogui`
+`goto start`
 
  - Change it to fit your needs
 @echo off - Makes it look perty :)
