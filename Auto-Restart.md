@@ -27,4 +27,4 @@ I would suggest using something like this, but you can configure it yourself.
 * You can also change `-Xmx3G` and `-Xms256M` to whatever amount of RAM you would like the server to use. Xmx is maximum, Xms is minimum.
 
 - More optional lines:
-*pause : will require a button press to continue to the next line
+* pause : will require a button press to continue to the next line
