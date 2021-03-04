@@ -1,5 +1,4 @@
-# **Welcome to the UhcCore Wiki!** 
-![](https://cdn.discordapp.com/icons/275664945348345866/be8aa65df0151057338e174bf7e8d058.webp?size=128)
+# **Welcome to the UhcCore ![](https://cdn.discordapp.com/icons/275664945348345866/be8aa65df0151057338e174bf7e8d058.png?size=32) Wiki!** 
 
 ## Overview
 
