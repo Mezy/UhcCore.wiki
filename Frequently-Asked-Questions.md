@@ -9,7 +9,16 @@
 You can use the /start command to force start games. The permission needed to use this command is uhc-core.commands.start.
 
 ### How do I add a custom lobby?
-You can add a custom lobby by placing a worldedit schemetic called lobby in plugins/UhcCore/.
+1. Select object with _WorldEdit wand_ (command to give it – `//wand`, default _Wooden Axe_).
+2. Stand on place, which you want (in UhcCore it will be `0,0`).
+3. Use the `//copy` command.
+4. Save it to the file with the `/schem save <filename>` command. Filename should be `lobby` for lobby schematic, `nether` for underground nether schematic or `arena` for deadmatch arena schematic.
+5. Get your schematic file:
+    - If you done that on server, your schematic is now exported in server folder – `<path_to_server_folder>/plugins/WorldEdit/schematics/<filename>.schem` or something similar.
+    - If you done that on singleplayer world, your schematic is now exported in Minecraft folder – `<path_to_minecraft_folder>/config/worldedit/schematics/<filename>.schem` or something similar.
+6. Grab the schematic file (`<filename>.schem`) that you created from the folder.
+7. Put exported schematic file to `<path_to_server_folder>/plugins/UhcCore/`.
+8. Now you can start or restart your Minecraft server on which you have UhcCore and WorldEdit and you should see schematic loaded.
 
 If you have a large lobby or want to include NPC's it's recommended to enable the `lobby-in-default-world` feature.
 
