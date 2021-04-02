@@ -1,14 +1,1 @@
-Add the API to your project using maven
-```
-<repository>
-  <id>jitpack.io</id>
-  <url>https://jitpack.io</url>
-</repository>
-```
-```
-<dependency>
-  <groupId>com.github.Mezy</groupId>
-  <artifactId>UhcCore</artifactId>
-  <version>v1.16</version>
-</dependency>
-```
+[The UhcCore API is on JitPack.](https://jitpack.io/#Mezy/UhcCore) Visit their page for instructions on how to import the API.
