@@ -1,6 +1,6 @@
 * [How do I force start games?](#how-do-i-force-start-games)
-* [How do I add a custom lobby?](#how-do-i-add-a-custom-lobby)
-* [How do I change the spawn point of the lobby?](#how-do-i-change-the-spawn-point-of-the-lobby)
+* [How do I add a custom lobby/nether/deadmatch arena?](#how-do-i-add-a-custom-lobbynetherdeadmatch-arena)
+* [How do I change the spawn point of the lobby/nether/deadmatch arena?](#how-do-i-change-the-spawn-point-of-the-lobbynetherdeadmatch-arena)
 * [Why does my server lag after startup?](#why-does-my-server-lag-after-startup)
 * [Having issues with a config file not changing / giving errors?](#having-issues-with-a-config-file-not-changing--giving-errors)
 * [I added a kit / craft but it doesn't appear in the menu?](#i-added-a-kit--craft-but-it-doesnt-appear-in-the-menu)
