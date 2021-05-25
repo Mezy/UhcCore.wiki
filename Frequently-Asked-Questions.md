@@ -1,9 +1,13 @@
+* [I can't join my server](#i-cant-join-my-server)
 * [How do I force start games?](#how-do-i-force-start-games)
 * [How do I add a custom lobby/nether/deadmatch arena?](#how-do-i-add-a-custom-lobbynetherdeadmatch-arena)
 * [How do I change the spawn point of the lobby/nether/deadmatch arena?](#how-do-i-change-the-spawn-point-of-the-lobbynetherdeadmatch-arena)
 * [Why does my server lag after startup?](#why-does-my-server-lag-after-startup)
 * [Having issues with a config file not changing / giving errors?](#having-issues-with-a-config-file-not-changing--giving-errors)
 * [I added a kit / craft but it doesn't appear in the menu?](#i-added-a-kit--craft-but-it-doesnt-appear-in-the-menu)
+
+### I can't join my server
+If you can't join your server it is probabbly still loading. This can take a few minutes as the map needs to be entirely generated. You can follow the progress in your console.
 
 ### How do I force start games?
 You can use the `/start` command to force start games. The permission needed to use this command is `uhc-core.commands.start`.
