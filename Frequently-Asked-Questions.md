@@ -1,7 +1,7 @@
 * [I can't join my server](#i-cant-join-my-server)
 * [How do I force start games?](#how-do-i-force-start-games)
-* [How do I add a custom lobby/nether/deadmatch arena?](#how-do-i-add-a-custom-lobbynetherdeadmatch-arena)
-* [How do I change the spawn point of the lobby/nether/deadmatch arena?](#how-do-i-change-the-spawn-point-of-the-lobbynetherdeadmatch-arena)
+* [How do I add a custom lobby / nether / deadmatch arena?](#how-do-i-add-a-custom-lobby--nether--deadmatch-arena)
+* [How do I change the spawn point of the lobby / nether / deadmatch arena?](#how-do-i-change-the-spawn-point-of-the-lobby--nether--deadmatch-arena)
 * [Why does my server lag after startup?](#why-does-my-server-lag-after-startup)
 * [Having issues with a config file not changing / giving errors?](#having-issues-with-a-config-file-not-changing--giving-errors)
 * [I added a kit / craft but it doesn't appear in the menu?](#i-added-a-kit--craft-but-it-doesnt-appear-in-the-menu)
@@ -12,7 +12,7 @@ If you can't join your server it is probabbly still loading. This can take a few
 ### How do I force start games?
 You can use the `/start` command to force start games. The permission needed to use this command is `uhc-core.commands.start`.
 
-### How do I add a custom lobby/nether/deadmatch arena?
+### How do I add a custom lobby / nether / deadmatch arena?
 1. Select object with _WorldEdit wand_ (command to give it – `//wand`, default _Wooden Axe_).
 2. Stand on place, which you want (in UhcCore it will be `0,0`).
 3. Use the `//copy` command.
@@ -26,7 +26,7 @@ You can use the `/start` command to force start games. The permission needed to 
 
 If you have a large lobby or want to include NPC's it's recommended to enable the `lobby-in-default-world` feature.
 
-### How do I change the spawn point of the lobby/nether/deadmatch arena?
+### How do I change the spawn point of the lobby / nether / deadmatch arena?
 The spawn point of the lobby is the block where from you copied the lobby in WorldEdit. To change it select the lobby, stand on the block you want players to spawn, type `//copy`, save the schemetic `//schem save lobby` and finally move the schemetic file from `plugins/Worldedit/schemetics/` to `plugins/UhcCore/`.
 
 ### Why does my server lag after startup?
